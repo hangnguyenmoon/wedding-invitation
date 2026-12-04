@@ -49,23 +49,23 @@ const daysInMonth = [
   },
   {
     title: "wed",
-    days: [0, 4, 11, 18, 25, 0],
-  },
-  {
-    title: "thu",
-    days: [0, 5, 12, 19, 26, 0],
-  },
-  {
-    title: "fri",
     days: [0, 6, 13, 20, 27, 0],
   },
   {
+    title: "thu",
+    days: [0, 7, 14, 21, 28, 0],
+  },
+  {
+    title: "fri",
+    days: [0, 1, 8, 15, 22, 29],
+  },
+  {
     title: "sat",
-    days: [0, 7, 14, 21, 27, 0],
+    days: [0, 2, 9, 16, 23, 30],
   },
   {
     title: "sun",
-    days: [1, 8, 15, 22, 29, 0],
+    days: [0, 3, 10, 17, 24, 31],
   },
 ];
 
@@ -73,8 +73,8 @@ const daysInMonth = [
 const introSection = {
   mainImage:
     "https://lh3.googleusercontent.com/rd-d/ALs6j_GKiRJW9_3-l5RetgiW1E-Rnc0_vw0EqsWbW05jAY85tHfk77KRRWz_6idKJl3kIXTCeR-NAY_nPF-BJZwH594jwFk867AhHbDnCYpR6GO-cVrVwu7gSEk5oEd-DrWvRU7btvh00RZqlRqZXBpCfZwqWzQAUBzQDCOjvCXy_zeyPB3XVHL3CWYvCWSlw-biQJaHvZc0x5emsLfs8qF7TfmAAHW3EzFX5B8FLN1l-Ng_u2Y4NSqo_r-upmUH_HT2u_zjM13Wxhw_rJQ94ZMIkjj4E_tCpYaLelhcQ3jyJ3nkzldtlNWfB6TjwHngoZetkSL8u5UXH-6eFmeQ0PElA246P_6QSlMOkc2DLoqtGZZ2A0hDs6HAulsT-eXL1yQv6nUtgffqA5DQk4Hpa8wn4dfkl4tqrH5VCNs5GRXPsBXdBJxAJc3MvH3V2WQlaq2WZaKE6bZjKgcPsqzd9yEFOkiNa9OjhbBF2T5v8Bx1_i53AmkGVpINi8E-eAdL6gF3yk4UdoPa7Z3J2Cewz8ZE23jd7Rb0fcO_NeZJ7Gx5rhlFa1KBr8zvICqxBJlNaT0tcdBeQa3lsQOQE9B8SQnOGSDbztN6TJfxiYbzabhjbxRYtORtjbyFBeabOFSuV7CQDB1LUMH_AHcEapwjkC7t69Mtl-bbu9wPYQjMdtvkNJTqmPdfaRPa8ti7ccZ6-eRneAw6NNg9_Id3ijFlZkjb_F6GJz0loATmQljE5kB5lqkXVIUKHiPK5vToR3L1HSD31EzzTTT42gSa_S6XyhHG5dEPCg4N-MgT_CVTIFG-6q2XeHGv8f_V5nNekRENNmKUjH3QLuIIJB6MT1M9IbgyJBwjHm1-w3tdSsc-WRrt3_JoNczS3oJ5W0tkuHrCU4Jtnmrqj9Dwvck3agOJGG3mATV5hhM5lp1tPp6IlnEmBdS7FZhnUpIYTDmD6t9s_QC8xIffL1cKD7zJMsInC3xROPoOPaK6ScS3eag0mXYtRwSFJZqXHykJQMVJi09Jr_dRCCFQuAIYa3kngFZA8XZlYd4kxrOvHwhk-dgd-BGQM_xa05tKALbLe2Ml9Pfj8wO7CMfPL-NTr0S65cCIxaUYM28Wg7VrespCcV9gLXDoqFiuwTzBNtj1iDGx42vk-OdFHR2DyfDMD4YYGoNLOcNBLtJFwwQoo--tLyo0ADd1sPOCgzgWQOBrJj5qum9bEp5veT7FsKt7TCOTzoxddrQMFHs7LbeMGrFAjnlY0PSqEVa0oHgZZs_DKWRuXcoh7uQji6fC1epSR-dTgzn4rsRixDLDtum1S-c=w1366-h647?auditContext=prefetch",
-  brideFirstLetter: "M",
-  groomFirstLetter: "A",
+  brideFirstLetter: "m",
+  groomFirstLetter: "a",
 };
 
 // profile section
