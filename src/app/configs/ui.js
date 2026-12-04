@@ -304,7 +304,7 @@ const metaData = {
   main: {
     title: "Báo Hỉ An - Ngọc | Kính Mời",
     graphImage:
-      "https://res.cloudinary.com/do6sozxbo/image/upload/v1730558395/wedding5/land.jpg",
+      "https://lh3.google.com/u/0/d/1F7MAtCnlKmsT6SpLtQ75NmgzNKhzVlvu=w1366-h647-iv2?auditContext=prefetch",
   },
 
   wish: {
