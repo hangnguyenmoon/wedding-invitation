@@ -25,14 +25,14 @@ const configConfetti = {
 const weddingInfo = [
   {
     time: {
-      date: "16/1",
+      date: "17/1",
       year: "2027",
-      time: "11:00",
-      full: "Thứ Bảy, Ngày 16 Tháng 1 năm 2027"
+      time: "10:00",
+      full: "Chủ Nhật, Ngày 17 Tháng 1 năm 2027"
     },
     address: "Thôn yên tĩnh , xã sông lô , tỉnh phú thọ",
-    street: "Thôn đồng thinh , xã sông lô , tỉnh phú thọ",
-    phone: "0375 889 827",
+    street: "Thôn yên tĩnh , xã sông lô , tỉnh phú thọ",
+    phone: "0923 316 666",
     posision: "bottom left",
   },
 ];
@@ -73,8 +73,8 @@ const daysInMonth = [
 const introSection = {
   mainImage:
     "https://lh3.googleusercontent.com/rd-d/ALs6j_GKiRJW9_3-l5RetgiW1E-Rnc0_vw0EqsWbW05jAY85tHfk77KRRWz_6idKJl3kIXTCeR-NAY_nPF-BJZwH594jwFk867AhHbDnCYpR6GO-cVrVwu7gSEk5oEd-DrWvRU7btvh00RZqlRqZXBpCfZwqWzQAUBzQDCOjvCXy_zeyPB3XVHL3CWYvCWSlw-biQJaHvZc0x5emsLfs8qF7TfmAAHW3EzFX5B8FLN1l-Ng_u2Y4NSqo_r-upmUH_HT2u_zjM13Wxhw_rJQ94ZMIkjj4E_tCpYaLelhcQ3jyJ3nkzldtlNWfB6TjwHngoZetkSL8u5UXH-6eFmeQ0PElA246P_6QSlMOkc2DLoqtGZZ2A0hDs6HAulsT-eXL1yQv6nUtgffqA5DQk4Hpa8wn4dfkl4tqrH5VCNs5GRXPsBXdBJxAJc3MvH3V2WQlaq2WZaKE6bZjKgcPsqzd9yEFOkiNa9OjhbBF2T5v8Bx1_i53AmkGVpINi8E-eAdL6gF3yk4UdoPa7Z3J2Cewz8ZE23jd7Rb0fcO_NeZJ7Gx5rhlFa1KBr8zvICqxBJlNaT0tcdBeQa3lsQOQE9B8SQnOGSDbztN6TJfxiYbzabhjbxRYtORtjbyFBeabOFSuV7CQDB1LUMH_AHcEapwjkC7t69Mtl-bbu9wPYQjMdtvkNJTqmPdfaRPa8ti7ccZ6-eRneAw6NNg9_Id3ijFlZkjb_F6GJz0loATmQljE5kB5lqkXVIUKHiPK5vToR3L1HSD31EzzTTT42gSa_S6XyhHG5dEPCg4N-MgT_CVTIFG-6q2XeHGv8f_V5nNekRENNmKUjH3QLuIIJB6MT1M9IbgyJBwjHm1-w3tdSsc-WRrt3_JoNczS3oJ5W0tkuHrCU4Jtnmrqj9Dwvck3agOJGG3mATV5hhM5lp1tPp6IlnEmBdS7FZhnUpIYTDmD6t9s_QC8xIffL1cKD7zJMsInC3xROPoOPaK6ScS3eag0mXYtRwSFJZqXHykJQMVJi09Jr_dRCCFQuAIYa3kngFZA8XZlYd4kxrOvHwhk-dgd-BGQM_xa05tKALbLe2Ml9Pfj8wO7CMfPL-NTr0S65cCIxaUYM28Wg7VrespCcV9gLXDoqFiuwTzBNtj1iDGx42vk-OdFHR2DyfDMD4YYGoNLOcNBLtJFwwQoo--tLyo0ADd1sPOCgzgWQOBrJj5qum9bEp5veT7FsKt7TCOTzoxddrQMFHs7LbeMGrFAjnlY0PSqEVa0oHgZZs_DKWRuXcoh7uQji6fC1epSR-dTgzn4rsRixDLDtum1S-c=w1366-h647?auditContext=prefetch",
-  brideFirstLetter: "m",
-  groomFirstLetter: "a",
+  brideFirstLetter: "N",
+  groomFirstLetter: "A",
 };
 
 // profile section
@@ -102,7 +102,7 @@ const profileSection = {
 
 const invitationSection = {
   imgs: [`${cdnLink}/e7`, "https://lh3.google.com/u/0/d/1gcDtaOb-6Jqg2YOCNBmFGKzi-1KpuP8q=w1366-h647-iv2?auditContext=prefetch" , "https://lh3.google.com/u/0/d/1gcDtaOb-6Jqg2YOCNBmFGKzi-1KpuP8q=w1366-h647-iv2?auditContext=prefetch"],
-  activeDay: 16,
+  activeDay: 17,
 };
 
 // album section
@@ -139,7 +139,7 @@ const giftSection = {
 const timerSection = {
   weddingTime: {
     year: 2027,
-    day: 16,
+    day: 17,
     month: 1,
   },
 };
