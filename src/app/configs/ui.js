@@ -30,7 +30,7 @@ const weddingInfo = [
       time: "11:00",
       full: "Thứ Bảy, Ngày 16 Tháng 1 năm 2027"
     },
-    address: "Thôn đồng thinh , xã sông lô , tỉnh phú thọ",
+    address: "Thôn  , xã sông lô , tỉnh phú thọ",
     street: "Thôn đồng thinh , xã sông lô , tỉnh phú thọ",
     phone: "0375 889 827",
     posision: "bottom left",
@@ -86,7 +86,7 @@ const profileSection = {
     {
       title: "bride",
       name: "Nguyễn Thị Mỹ Ngọc",
-      avatar: `${cdnLink}/bride6`,
+      avatar: ["https://lh3.google.com/u/0/d/1-CYQDJcRZCy9UQoBq4fTOjJvRWW3hBzP=w1366-h647-iv2?auditContext=prefetch"],
       images: [`${cdnLink}/bride4`, `${cdnLink}/bride7`],
     },
     {
