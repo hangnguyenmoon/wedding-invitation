@@ -30,7 +30,7 @@ const weddingInfo = [
       time: "11:00",
       full: "Thứ Bảy, Ngày 16 Tháng 1 năm 2027"
     },
-    address: "Thôn  , xã sông lô , tỉnh phú thọ",
+    address: "Thôn yên tĩnh , xã sông lô , tỉnh phú thọ",
     street: "Thôn đồng thinh , xã sông lô , tỉnh phú thọ",
     phone: "0375 889 827",
     posision: "bottom left",
