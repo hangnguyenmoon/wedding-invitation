@@ -33,6 +33,7 @@ const weddingInfo = [
     address: "Thôn yên tĩnh , xã sông lô , tỉnh phú thọ",
     street: "Thôn yên tĩnh , xã sông lô , tỉnh phú thọ",
     phone: "0923 316 666",
+    position: "bottom left",
   },
 ];
 
