@@ -152,11 +152,11 @@ const finalSection = {
 
 // Album Page
 
-const albumPage = []
+const albumPage = {
   topImage: ["https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch"],
   bottomImage: ["https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch"],
   mainImage: ["https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch"],
-];
+};
 
 const albumA = [
   {
