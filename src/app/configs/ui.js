@@ -101,21 +101,14 @@ const profileSection = {
 // invitation section
 
 const invitationSection = {
-  imgs: [`${cdnLink}/e7`, "https://lh3.google.com/u/0/d/1gcDtaOb-6Jqg2YOCNBmFGKzi-1KpuP8q=w1366-h647-iv2?auditContext=prefetch", "https://lh3.google.com/u/0/d/1gcDtaOb-6Jqg2YOCNBmFGKzi-1KpuP8q=w1366-h647-iv2?auditContext=prefetch"],
+  imgs: [`${cdnLink}/e7`, "https://lh3.google.com/u/0/d/1gcDtaOb-6Jqg2YOCNBmFGKzi-1KpuP8q=w1366-h647-iv2?auditContext=prefetch" , "https://lh3.google.com/u/0/d/1gcDtaOb-6Jqg2YOCNBmFGKzi-1KpuP8q=w1366-h647-iv2?auditContext=prefetch"],
   activeDay: 16,
 };
 
 // album section
 
 const albumSection = {
-  images: [
-    "https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch",
-    "https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch",
-    "https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch",
-    "https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch",
-    "https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch",
-    "https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch",
-  ],
+  images: ["https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch" , "https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch" , "https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch" , "https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch" , "https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch" , "https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch"],
 };
 
 // guestbook section
@@ -154,20 +147,15 @@ const timerSection = {
 // final section
 
 const finalSection = {
-  images: [
-    "https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch",
-    "https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch",
-    "https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch",
-    "https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch",
-  ],
+  images: ["https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch" , "https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch" , "https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch" , "https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch"],
 };
 
 // Album Page
 
-const albumPage = [
-  topImage: "https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch",
-  bottomImage: "https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch",
-  mainImage: "https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch",
+const albumPage = []
+  topImage: ["https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch"],
+  bottomImage: ["https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch"],
+  mainImage: ["https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch"],
 ];
 
 const albumA = [
@@ -302,24 +290,24 @@ const metaData = {
   main: {
     title: "Báo Hỉ An - Ngọc | Kính Mời",
     graphImage:
-      "https://lh3.google.com/u/0/d/1F7MAtCnlKmsT6SpLtQ75NmgzNKhzVlvu=w1366-h647-iv2?auditContext=prefetch",
+      ["https://lh3.google.com/u/0/d/1F7MAtCnlKmsT6SpLtQ75NmgzNKhzVlvu=w1366-h647-iv2?auditContext=prefetch"],
   },
 
   wish: {
     title: "Tất cả lời chúc dành cho An - Ngọc",
     graphImage:
-      "https://res.cloudinary.com/do6sozxbo/image/upload/v1730558395/wedding5/am11.jpg",
+      ["https://res.cloudinary.com/do6sozxbo/image/upload/v1730558395/wedding5/am11.jpg"],
   },
 
   invitation: {
     title: "Báo Hỉ | Form Nhập Tên",
     graphImage:
-      "https://res.cloudinary.com/do6sozxbo/image/upload/v1730394150/wedding5_1/a3.jpg",
+      ["https://res.cloudinary.com/do6sozxbo/image/upload/v1730394150/wedding5_1/a3.jpg"],
   },
   album: {
     title: "Album của An - Ngọc`",
     graphImage:
-      "https://res.cloudinary.com/do6sozxbo/image/upload/v1730558395/wedding5/final3.jpg",
+      ["https://res.cloudinary.com/do6sozxbo/image/upload/v1730558395/wedding5/final3.jpg"],
   },
 };
 
