@@ -25,13 +25,13 @@ const configConfetti = {
 const weddingInfo = [
   {
     time: {
-      date: "16-17/1",
+      date: "16/1",
       year: "2027",
       time: "11:00",
-      full: "Thứ Bảy, Ngày 16 Tháng 1 năm 2027", "Chủ Nhật, Ngày 17 Tháng 1 năm 2027 "
+      full: "Thứ Bảy, Ngày 16 Tháng 1 năm 2027"
     },
-    address: "Thôn Đồng Thinh , xã Sông Lô , tỉnh Phú Thọ",
-    street: "Tổ 23A , xã tân lập , huyện đồng phú , tỉnh bình phước",
+    address: "Thôn đồng thinh , xã sông lô , tỉnh phú thọ",
+    street: "Thôn đồng thinh , xã sông lô , tỉnh phú thọ",
     phone: "0375 889 827",
     posision: "bottom left",
   },
