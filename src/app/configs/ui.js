@@ -1,6 +1,6 @@
 import images from "../images";
 
-const WISH_API_LINK = ""; // use mock api
+const WISH_API_LINK = ""; // use mo
 const cdnLink =
   "https://res.cloudinary.com/do6sozxbo/image/upload/f_auto,q_auto/v1/wedding5";
 
@@ -73,8 +73,8 @@ const daysInMonth = [
 const introSection = {
   mainImage:
     "https://res.cloudinary.com/do6sozxbo/image/upload/f_auto,q_auto/v1/wedding5/e3",
-  brideFirstLetter: "T",
-  groomFirstLetter: "H",
+  brideFirstLetter: "M",
+  groomFirstLetter: "A",
 };
 
 // profile section
@@ -85,13 +85,13 @@ const profileSection = {
   profiles: [
     {
       title: "bride",
-      name: "Trần Thị Thúy",
+      name: "Nguyễn Thị Mỹ Ngọc",
       avatar: `${cdnLink}/bride6`,
       images: [`${cdnLink}/bride4`, `${cdnLink}/bride7`],
     },
     {
       title: "groom",
-      name: "Lang Mạnh Hùng",
+      name: "Hoàng Minh An",
       avatar: `${cdnLink}/groom2`,
       images: [`${cdnLink}/groom3`, `${cdnLink}/groom1`],
     },
@@ -131,13 +131,13 @@ const giftSection = {
   image:
     "https://res.cloudinary.com/do6sozxbo/image/upload/v1730383598/wedding5/am3.jpg",
   brideBank: {
-    name: "Trần Thị Thuý",
+    name: "Nguyễn Thị Mỹ Ngọc",
     bankName: "Vietinbank ",
     qr: images.qr2.default.src,
     bankNumber: "107880386791",
   },
   groomBank: {
-    name: "Lang Mạnh Hùng",
+    name: "Hoàng Minh An",
     bankName: "MB BANK",
     qr: images.qr.default.src,
     bankNumber: "9999999996654",
@@ -302,13 +302,13 @@ const albums = [...albumA, ...albumB, ...albumC]; // for preview
 
 const metaData = {
   main: {
-    title: "Báo Hỉ Hùng - Thúy | Kính Mời",
+    title: "Báo Hỉ An - Ngọc | Kính Mời",
     graphImage:
       "https://res.cloudinary.com/do6sozxbo/image/upload/v1730558395/wedding5/land.jpg",
   },
 
   wish: {
-    title: "Tất cả lời chúc dành cho Hùng - Thúy",
+    title: "Tất cả lời chúc dành cho An - Ngọc",
     graphImage:
       "https://res.cloudinary.com/do6sozxbo/image/upload/v1730558395/wedding5/am11.jpg",
   },
@@ -319,7 +319,7 @@ const metaData = {
       "https://res.cloudinary.com/do6sozxbo/image/upload/v1730394150/wedding5_1/a3.jpg",
   },
   album: {
-    title: "Album của Hùng - Thúy`",
+    title: "Album của An - Ngọc`",
     graphImage:
       "https://res.cloudinary.com/do6sozxbo/image/upload/v1730558395/wedding5/final3.jpg",
   },
