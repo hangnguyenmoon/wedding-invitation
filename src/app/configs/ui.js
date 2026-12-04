@@ -37,15 +37,15 @@ const weddingInfo = [
   },
 ];
 
-// December
+// January
 const daysInMonth = [
   {
     title: "mon",
-    days: [0, 2, 9, 16, 23, 30],
+    days: [0, 4, 11, 18, 25, 0],
   },
   {
     title: "tue",
-    days: [0, 3, 10, 17, 24, 31],
+    days: [0, 5, 12, 19, 26, 0],
   },
   {
     title: "wed",
