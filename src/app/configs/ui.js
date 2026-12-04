@@ -87,7 +87,7 @@ const profileSection = {
       title: "bride",
       name: "Nguyễn Thị Mỹ Ngọc",
       avatar: ["https://lh3.google.com/u/0/d/1-CYQDJcRZCy9UQoBq4fTOjJvRWW3hBzP=w1366-h647-iv2?auditContext=prefetch"],
-      images: [`${cdnLink}/bride4`, `${cdnLink}/bride7`],
+      images: ["https://lh3.google.com/u/0/d/1UC8GtKe3sd5RjaMFCagHG-la7LUJLiGc=w1366-h647-iv2?auditContext=forDisplay", "https://lh3.google.com/u/0/d/1G1gX4rvam3XF3pK8P4ajzQ293IILVgzy=w1366-h647-iv2?auditContext=prefetch"],
     },
     {
       title: "groom",
