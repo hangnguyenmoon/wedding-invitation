@@ -33,7 +33,6 @@ const weddingInfo = [
     address: "Thôn yên tĩnh , xã sông lô , tỉnh phú thọ",
     street: "Thôn yên tĩnh , xã sông lô , tỉnh phú thọ",
     phone: "0923 316 666",
-    posision: "bottom left",
   },
 ];
 
@@ -87,13 +86,11 @@ const profileSection = {
       title: "bride",
       name: "Nguyễn Thị Mỹ Ngọc",
       avatar: ["https://lh3.google.com/u/0/d/1-CYQDJcRZCy9UQoBq4fTOjJvRWW3hBzP=w1366-h647-iv2?auditContext=prefetch"],
-      images: ["https://lh3.google.com/u/0/d/1UC8GtKe3sd5RjaMFCagHG-la7LUJLiGc=w1366-h647-iv2?auditContext=forDisplay", "https://lh3.google.com/u/0/d/1G1gX4rvam3XF3pK8P4ajzQ293IILVgzy=w1366-h647-iv2?auditContext=prefetch"],
     },
     {
       title: "groom",
       name: "Hoàng Minh An",
       avatar: ["https://lh3.google.com/u/0/d/1gcDtaOb-6Jqg2YOCNBmFGKzi-1KpuP8q=w1366-h647-iv2?auditContext=prefetch"],
-      images: ["https://lh3.google.com/u/0/d/1gcDtaOb-6Jqg2YOCNBmFGKzi-1KpuP8q=w1366-h647-iv2?auditContext=prefetch", "https://lh3.google.com/u/0/d/1gcDtaOb-6Jqg2YOCNBmFGKzi-1KpuP8q=w1366-h647-iv2?auditContext=prefetch"],
     },
   ],
 };
@@ -115,7 +112,7 @@ const albumSection = {
 
 const guestbookSection = {
   image: `${cdnLink}/e5`,
-  time: "12/12/2024",
+  time: "17/1/2027",
 };
 
 // gift section
