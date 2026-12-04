@@ -92,8 +92,8 @@ const profileSection = {
     {
       title: "groom",
       name: "Hoàng Minh An",
-      avatar: `${cdnLink}/groom2`,
-      images: [`${cdnLink}/groom3`, `${cdnLink}/groom1`],
+      avatar: ["https://lh3.google.com/u/0/d/1gcDtaOb-6Jqg2YOCNBmFGKzi-1KpuP8q=w1366-h647-iv2?auditContext=prefetch"],
+      images: ["https://lh3.google.com/u/0/d/1gcDtaOb-6Jqg2YOCNBmFGKzi-1KpuP8q=w1366-h647-iv2?auditContext=prefetch", "https://lh3.google.com/u/0/d/1gcDtaOb-6Jqg2YOCNBmFGKzi-1KpuP8q=w1366-h647-iv2?auditContext=prefetch"],
     },
   ],
 };
@@ -101,20 +101,20 @@ const profileSection = {
 // invitation section
 
 const invitationSection = {
-  imgs: [`${cdnLink}/e7`, `${cdnLink}/e4`, `${cdnLink}/e6`],
-  activeDay: 22,
+  imgs: [`${cdnLink}/e7`, "https://lh3.google.com/u/0/d/1gcDtaOb-6Jqg2YOCNBmFGKzi-1KpuP8q=w1366-h647-iv2?auditContext=prefetch", "https://lh3.google.com/u/0/d/1gcDtaOb-6Jqg2YOCNBmFGKzi-1KpuP8q=w1366-h647-iv2?auditContext=prefetch"],
+  activeDay: 16,
 };
 
 // album section
 
 const albumSection = {
   images: [
-    `${cdnLink}/e1`,
-    `${cdnLink}/e3`,
-    `${cdnLink}/e4`,
-    `${cdnLink}/e5`,
-    `${cdnLink}/e7`,
-    `${cdnLink}/e8`,
+    "https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch",
+    "https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch",
+    "https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch",
+    "https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch",
+    "https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch",
+    "https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch",
   ],
 };
 
@@ -132,24 +132,22 @@ const giftSection = {
     "https://res.cloudinary.com/do6sozxbo/image/upload/v1730383598/wedding5/am3.jpg",
   brideBank: {
     name: "Nguyễn Thị Mỹ Ngọc",
-    bankName: "Vietinbank ",
-    qr: images.qr2.default.src,
-    bankNumber: "107880386791",
+    bankName: "Techcombank ",
+    bankNumber: "9881238888",
   },
   groomBank: {
     name: "Hoàng Minh An",
-    bankName: "MB BANK",
-    qr: images.qr.default.src,
-    bankNumber: "9999999996654",
+    bankName: "TPbank",
+    bankNumber: "59626686886",
   },
 };
 
 // timer
 const timerSection = {
   weddingTime: {
-    year: 2024,
-    day: 22,
-    month: 12,
+    year: 2027,
+    day: 16,
+    month: 1,
   },
 };
 
@@ -157,20 +155,20 @@ const timerSection = {
 
 const finalSection = {
   images: [
-    `${cdnLink}/final1`,
-    `${cdnLink}/final2`,
-    `${cdnLink}/final3`,
-    `${cdnLink}/final4`,
+    "https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch",
+    "https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch",
+    "https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch",
+    "https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch",
   ],
 };
 
 // Album Page
 
-const albumPage = {
-  topImage: `${cdnLink}/aland3`,
-  bottomImage: `${cdnLink}/aland2`,
-  mainImage: `${cdnLink}/e1`,
-};
+const albumPage = [
+  topImage: "https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch",
+  bottomImage: "https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch",
+  mainImage: "https://lh3.google.com/u/0/d/1ZsLnrJk947yQZ4ugn8ynqPEzxKg8u4SO=w1366-h647-iv1?auditContext=prefetch",
+];
 
 const albumA = [
   {
